@@ -1,1 +1,1 @@
-# git-test – version fra main
+# git-test – samlet version
