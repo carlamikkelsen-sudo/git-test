@@ -1,1 +1,1 @@
-# git-test – version fra conflict-test
+# git-test – samlet version
