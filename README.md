@@ -1,3 +1,1 @@
-# git-test
-## Om dette repo
-Mit første forsøg med Git og branches.
+# git-test – version fra main
